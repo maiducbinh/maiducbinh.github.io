@@ -14,7 +14,7 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 </head>
 <body class="light-theme">
     <!-- Navigation -->
@@ -51,24 +51,30 @@
             <!-- Home Section -->
             <section id="home" class="home-section">
                 <div class="about-me">
-                    <h1 class="page-title">About me</h1>
+                    <p class="hero-kicker"><span></span> AI Researcher &amp; Teaching Assistant · Hanoi, Vietnam</p>
+                    <h1 class="page-title">Building generative AI that connects <span>audio, language &amp; vision.</span></h1>
                     <div class="about-content">
                         <div class="about-text">
                             <p>
-                                Hello, I am Binh Duc Mai. I am pursuing a B.Eng. at PTIT (2021 – 2026) with a current CGPA of 3.84, under the supervision of 
-                                <a href="https://scholar.google.com/citations?hl=vi&user=wXkxRzwAAAAJ" target="_blank">Dr. Cong Tran</a>. 
-                                Currently, I am working as a Research Assistant at Faculty of AI - PTIT, where I focus on generative models for audio. 
-                                My research interests include generative models, multimodal models, computer vision, natural language processing, 
-                                and audio/signal processing.
+                                Hello, I am Binh Duc Mai, a Teaching Assistant at the Faculty of Artificial Intelligence, PTIT. I earned an Engineer&rsquo;s degree in Information Technology (Honors) from PTIT in January 2026 with a CGPA of 3.84/4.0, graduating as Salutatorian (ranked 2nd in my cohort) with an Excellent classification, under the supervision of
+                                <a href="https://scholar.google.com/citations?hl=vi&amp;user=wXkxRzwAAAAJ" target="_blank">Dr. Cong Tran</a>.
+                                My research focuses on generative modeling, including VAEs, GANs, and diffusion models, as well as natural language processing, audio processing, and multimodal representation learning.
                             </p>
 
                             <p>
-                                I look forward to the opportunity to pursue a PhD after graduation.
+                                Recently, my work has centered on efficient one-step generation for audio, speech, and motion. Our paper <strong>MixiMotion</strong> received the <strong>Best Paper Award for Practical Innovation</strong> at SOICT 2026.
+                            </p>
+
+                            <p>
+                                I am seeking PhD opportunities where I can continue exploring efficient and multimodal generative AI.
                             </p>
                             <div class="contact-info">
-                                <p><strong>Email:</strong> binhmai2205@gmail.com </p>
-                                <p><strong>Institution:</strong> Posts and Telecommunications Institute of Technology - PTIT</p>
-                                <p><strong>Research Areas:</strong> Generative Models, Multimodal Models, Computer Vision, Natural Language Processing, Audio/Signal Processing</p>
+                                <p class="contact-item"><strong>Email</strong><span>binhmai2205@gmail.com</span></p>
+                                <p class="contact-item"><strong>Phone</strong><span>+84 354 502 256</span></p>
+                                <p class="contact-item contact-wide"><strong>Institution</strong><span>Posts and Telecommunications Institute of Technology (PTIT)</span></p>
+                                <p class="contact-item contact-wide"><strong>Research Areas</strong><span>Generative Modeling, Natural Language Processing, Audio Processing, Multimodal Representation Learning</span></p>
+                                <p class="contact-item contact-wide"><strong>Technical Skills</strong><span>Python, PyTorch, TensorFlow, NumPy, CUDA, C/C++, Linux, Git, Docker, ChromaDB, LangChain, FastAPI, Hugging Face, Pandas, Scikit-learn, SQL</span></p>
+                                <p class="contact-item contact-wide"><strong>Languages</strong><span>English (IELTS 7.5)</span></p>
                             </div>
                         </div>
                         <div class="profile-image">
@@ -82,7 +88,7 @@
                             <p>Let's connect and collaborate!</p>
                         </div>
                         <div class="social-links">
-                            <a href="https://www.linkedin.com/in/binh-mai-duc/" class="social-link linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                            <a href="https://www.linkedin.com/in/binhducmai/" class="social-link linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn">
                                 <i class="fab fa-linkedin"></i>
                             </a>
                             <a href="https://github.com/maiducbinh" class="social-link github" target="_blank" rel="noopener noreferrer" title="GitHub">
@@ -106,6 +112,83 @@
             <section id="publications" class="section">
                 <h2 class="section-title">Publications</h2>
                 <div class="publications-list">
+                    <div class="publication-item">
+                        <div class="publication-year">2026</div>
+                        <div class="publication-content">
+                            <div class="publication-header">
+                                <span class="journal-badge">Conference Paper &middot; Oral</span>
+                                <span class="publication-date">Accepted</span>
+                            </div>
+                            <h3 class="publication-title">MixiMotion: One-Step Text-to-Motion Generation via Asymmetric Set Distillation</h3>
+                            <p class="paper-award"><i class="fas fa-trophy"></i> Best Paper Award for Practical Innovation</p>
+                            <p class="authors">H. Dinh, <strong>Binh Mai*</strong>, T. Q. B. Le, L. Nguyen, C. Tran</p>
+                            <p class="journal-name"><em>International Symposium on Information and Communication Technology (SOICT) 2026</em> (Co-first author)</p>
+                            <div class="publication-links">
+                                <a href="https://arxiv.org/abs/2609.23010" class="publication-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-file-alt"></i>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-item">
+                        <div class="publication-year">2026</div>
+                        <div class="publication-content">
+                            <div class="publication-header">
+                                <span class="journal-badge">Conference Paper &middot; Poster</span>
+                                <span class="publication-date">Accepted</span>
+                            </div>
+                            <h3 class="publication-title">MixiSpeech: Progressive State Distillation for One-Step Vietnamese TTS</h3>
+                            <p class="authors">T. Q. B. Le, <strong>Binh Mai*</strong>, H. Dinh, L. Nguyen, C. Tran</p>
+                            <p class="journal-name"><em>International Symposium on Information and Communication Technology (SOICT) 2026</em> (Co-first author)</p>
+                            <div class="publication-links">
+                                <a href="https://arxiv.org/abs/2610.25394" class="publication-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-file-alt"></i>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-item">
+                        <div class="publication-year">2026</div>
+                        <div class="publication-content">
+                            <div class="publication-header">
+                                <span class="journal-badge">Journal Article</span>
+                                <span class="publication-date">Under Review</span>
+                            </div>
+                            <h3 class="publication-title">SwiftAudio: Data-Efficient Caption-Only Distillation for One-Step Text-to-Audio Diffusion-Based Generation</h3>
+                            <p class="authors"><strong>Binh Mai</strong>, T. Hoang-Anh, T. Q. B. Le, H. Dinh, C. Pham, C. Tran</p>
+                            <p class="journal-name"><em>IEEE Transactions on Audio, Speech, and Language Processing</em></p>
+                            <div class="publication-links">
+                                <a href="https://arxiv.org/abs/2606.31259" class="publication-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-file-alt"></i>
+                                    arXiv
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="publication-item">
+                        <div class="publication-year">2025</div>
+                        <div class="publication-content">
+                            <div class="publication-header">
+                                <span class="journal-badge">Conference Paper</span>
+                                <span class="publication-date">Published</span>
+                            </div>
+                            <h3 class="publication-title">Synthesizing Cultural Heritage: An End-to-End System for Designing Jewelry with Vietnamese Hue Imperial Motifs</h3>
+                            <p class="authors">H. Nguyen, <strong>Binh Mai*</strong>, H. Hoang, H. Dao, C. Tran</p>
+                            <p class="journal-name"><em>Proceedings of the International Symposium on Information and Communication Technology (SOICT)</em>, Nha Trang, Vietnam, Springer (Co-first author)</p>
+                            <div class="publication-links">
+                                <a href="https://doi.org/10.1007/978-981-92-2590-3_14" class="publication-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    Paper
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
                     <div class="publication-item">
                         <div class="publication-year">2025</div>
                         <div class="publication-content">
@@ -153,6 +236,24 @@
                 <h2 class="section-title">News</h2>
                 <div class="news-list">
                     <div class="news-item">
+                        <div class="news-date">05/12/2026</div>
+                        <div class="news-content">
+                            <p>Our paper <strong>"MixiMotion: One-Step Text-to-Motion Generation via Asymmetric Set Distillation"</strong> received the <strong>Best Paper Award for Practical Innovation</strong> at <em>SOICT 2026</em> in Ho Chi Minh City. 🏆</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-date">12/2026</div>
+                        <div class="news-content">
+                            <p>Two co-first-author papers presented at <em>SOICT 2026</em>: <strong>MixiMotion</strong> (Oral) and <strong>MixiSpeech</strong> (Poster).</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-date">03/2026</div>
+                        <div class="news-content">
+                            <p>I started working as a <strong>Teaching Assistant</strong> at the Faculty of Artificial Intelligence, PTIT.</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
                         <div class="news-date">11/01/2026</div>
                         <div class="news-content">
                             <p>My team received the <strong>Top 10 Best Graduation Theses</strong> for our graduation project at PTIT.</p>
@@ -191,7 +292,7 @@
                     <div class="news-item">
                         <div class="news-date">01/04/2025</div>
                         <div class="news-content">
-                            <p>I started working as a <strong>Research Assistant</strong> at Faculty of AI, PTIT under the supervision of Dr. Cong Tran.</p>
+                            <p>I started working as a <strong>Research Assistant</strong> at the Faculty of Artificial Intelligence, PTIT under the supervision of Dr. Cong Tran.</p>
                         </div>
                     </div>
                     
@@ -208,7 +309,21 @@
             <!-- Awards Section -->
             <section id="awards" class="section">
                 <h2 class="section-title">Awards</h2>
-                <div class="awards-list"> 
+                <div class="awards-list">
+                    <div class="award-item">
+                        <div class="award-year">2026</div>
+                        <div class="award-content">
+                            <h3>Best Paper Award for Practical Innovation &mdash; SOICT 2026</h3>
+                            <p class="award-institution">The 15th International Symposium on Information and Communication Technology, Ho Chi Minh City (for &ldquo;MixiMotion: One-Step Text-to-Motion Generation via Asymmetric Set Distillation&rdquo;)</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-year">2026</div>
+                        <div class="award-content">
+                            <h3>Salutatorian, Information Technology (Honors)</h3>
+                            <p class="award-institution">Posts and Telecommunications Institute of Technology</p>
+                        </div>
+                    </div>
                     <div class="award-item">
                         <div class="award-year">2026</div>
                         <div class="award-content">
@@ -217,10 +332,31 @@
                         </div>
                     </div>
                     <div class="award-item">
+                        <div class="award-year">2025</div>
+                        <div class="award-content">
+                            <h3>Team Participant &mdash; Coding Fest (Team GlamAura)</h3>
+                            <p class="award-institution">The University of Sydney</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
                         <div class="award-year">2022</div>
                         <div class="award-content">
                             <h3>Honorable Mention - ICPC Vietnam National Programming Contest</h3>
-                            <p class="award-institution">ICPC Vietnam</p>
+                            <p class="award-institution">ICPC Vietnam (Highest-ranked PTIT team)</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-year">2022</div>
+                        <div class="award-content">
+                            <h3>Top 10 Best Teams &mdash; ICPC PTIT</h3>
+                            <p class="award-institution">Posts and Telecommunications Institute of Technology</p>
+                        </div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-year">2019</div>
+                        <div class="award-content">
+                            <h3>Provincial Consolation Prize in Informatics &mdash; Specialized Division</h3>
+                            <p class="award-institution">Bac Giang Province (Top 8 provincial scores in Informatics)</p>
                         </div>
                     </div>
                 </div>
@@ -261,16 +397,58 @@
                 <h2 class="section-title">Experience</h2>
                 <div class="experience-list">
                     <div class="experience-item">
-                        <div class="experience-period">2025 - Present</div>
+                        <div class="experience-period">Mar 2026 &ndash; Present</div>
+                        <div class="experience-content">
+                            <h3>Teaching Assistant</h3>
+                            <p class="institution">Faculty of Artificial Intelligence, PTIT</p>
+                            <ul class="responsibilities">
+                                <li>Support teaching activities, student guidance, and practical sessions for artificial intelligence-related courses.</li>
+                                <li>Assist faculty members with research activities, course preparation, and academic documentation.</li>
+                            </ul>
+                            <div class="project-tech experience-tech">
+                                <span class="tech-tag">Teaching</span>
+                                <span class="tech-tag">Artificial Intelligence</span>
+                                <span class="tech-tag">Research Support</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-period">2025 &ndash; Present</div>
+                        <div class="experience-content">
+                            <h3>Project Leader &mdash; Chatbots for Learning Support</h3>
+                            <p class="institution">Posts and Telecommunications Institute of Technology (PTIT)</p>
+                            <ul class="responsibilities">
+                                <li>Led the end-to-end development of study-support chatbots for PTIT students (Q&amp;A, tutoring, and course guidance).</li>
+                                <li>Built the content pipeline: aggregating course materials, cleaning/structuring documents, and maintaining updates across semesters.</li>
+                            </ul>
+                            <div class="project-tech experience-tech">
+                                <span class="tech-tag">Chatbot</span>
+                                <span class="tech-tag">RAG</span>
+                                <span class="tech-tag">LangChain</span>
+                                <span class="tech-tag">ChromaDB</span>
+                                <span class="tech-tag">EdTech</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-period">Apr 2025 &ndash; Dec 2025</div>
                         <div class="experience-content">
                             <h3>Research Assistant</h3>
-                            <p class="institution">Faculty of AI, PTIT</p>
+                            <p class="institution">Faculty of Artificial Intelligence, PTIT</p>
                             <p class="supervisor">Supervised by: Dr. Cong Tran</p>
                             <ul class="responsibilities">
-                                <li>Participate in scientific research projects and contribute to publishing papers in international journals and conferences.</li>
-                                <li>Support faculty members and research teams in academic and departmental activities.</li>
-                                <li>Assist in teaching-related tasks, including preparing materials, guiding students, and facilitating discussions.</li>
+                                <li>Participated in scientific research projects and contributed to papers published in international journals and conferences (ICT Express, SOICT).</li>
+                                <li>Supported faculty members and research teams in academic and departmental activities.</li>
+                                <li>Assisted in teaching-related tasks, including preparing materials, guiding students, and facilitating discussions.</li>
                             </ul>
+                            <div class="project-tech experience-tech">
+                                <span class="tech-tag">Generative AI</span>
+                                <span class="tech-tag">Diffusion Models</span>
+                                <span class="tech-tag">PyTorch</span>
+                                <span class="tech-tag">Multimodal Learning</span>
+                            </div>
                         </div>
                     </div>
                     
@@ -284,12 +462,6 @@
                     <div class="project-item">
                         <div class="project-header">
                             <h3>LISA Chatbot</h3>
-                            <div class="project-links">
-                                <a href="#" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    Link
-                                </a>
-                            </div>
                         </div>
                         <p class="project-description">
                             Lisa is a multilingual chatbot developed for international students studying at PTIT. It supports three languages — Vietnamese, English, and Lao — to assist students in accessing academic information, navigating campus life, and connecting with university resources more easily.
@@ -297,18 +469,13 @@
                         <div class="project-tech">
                             <span class="tech-tag">Chatbot</span>
                             <span class="tech-tag">RAG</span>
+                            <span class="tech-tag">Multilingual AI</span>
                         </div>
                     </div>
                     
                     <div class="project-item">
                         <div class="project-header">
                             <h3>MBA Chatbot</h3>
-                            <div class="project-links">
-                                <a href="https://mba.ptit.edu.vn/mini/" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    Link
-                                </a>
-                            </div>
                         </div>
                         <p class="project-description">
                             The MBA Chatbot is a comprehensive system designed to support MBA students throughout their studies. It consists of 12 specialized chatbots, each corresponding to a specific course, along with one general chatbot that provides overall academic assistance. Together, they help students with subject-specific guidance, course-related information, and general support for their MBA program.
@@ -316,18 +483,13 @@
                         <div class="project-tech">
                             <span class="tech-tag">Chatbot</span>
                             <span class="tech-tag">RAG</span>
+                            <span class="tech-tag">EdTech</span>
                         </div>
                     </div>
                     
                     <div class="project-item">
                         <div class="project-header">
                             <h3>Python Learning Support System</h3>
-                            <div class="project-links">
-                                <a href="https://aiservice2.ptit.edu.vn/python/" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    Link
-                                </a>
-                            </div>
                         </div>
                         <p class="project-description">
                            This system is designed to enhance the learning experience of students studying Python. It allows learners to:
@@ -338,8 +500,9 @@
   <div>• Strengthen knowledge through multiple-choice quizzes.</div>
   <div>• Interact with a tutoring chatbot for personalized guidance and support.</div>
                         <div class="project-tech">
-                            <span class="tech-tag">Framework</span>
-                            <span class="tech-tag">Innovation</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AI Tutor</span>
+                            <span class="tech-tag">EdTech</span>
                         </div>
                     </div>
                 </div>
@@ -355,11 +518,12 @@
                 <div class="footer-section">
                     <h3>Contact Information</h3>
                     <p><i class="fas fa-envelope"></i> binhmai2205@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +84 354 502 256</p>
                     <p><i class="fas fa-map-marker-alt"></i> Posts and Telecommunications Institute of Technology (PTIT)</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Binh Duc Mai. All rights reserved.</p>
+                <p>&copy; 2026 Binh Duc Mai. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -442,6 +606,7 @@
 
         // Active navigation highlighting
         window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 24);
             let current = '';
             const sections = document.querySelectorAll('section');
             
@@ -460,6 +625,23 @@
                 }
             });
         });
+
+        // Reveal cards as they enter the viewport
+        const revealTargets = document.querySelectorAll(
+            '.publication-item, .news-item, .award-item, .scholarship-item, .experience-item, .project-item'
+        );
+        if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            revealTargets.forEach(item => item.classList.add('reveal'));
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            revealTargets.forEach(item => revealObserver.observe(item));
+        }
 
         // BibTeX Inline functionality
         // BibTeX data for different papers
